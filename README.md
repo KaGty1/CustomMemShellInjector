@@ -5,6 +5,13 @@
 ![Static Badge](https://img.shields.io/badge/Version-1.0-blue)
 
 
+## 使用须知
+
+`Godzilla`本身存在一些`BUG`，使用本插件前需要在设置中关闭`Godzilla`的缓存功能，否则会产生报错
+
+<img width="1723" height="726" alt="image" src="https://github.com/user-attachments/assets/eaceb49c-1997-462b-8f21-78bedc192816" />
+
+
 
 ## 实现功能
 
